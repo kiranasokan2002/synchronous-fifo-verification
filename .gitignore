@@ -1,0 +1,11 @@
+# Simulator generated files
+work/
+transcript
+vsim.wlf
+*.wlf
+modelsim.ini
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
